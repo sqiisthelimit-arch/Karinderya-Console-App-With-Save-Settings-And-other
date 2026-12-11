@@ -1,0 +1,134 @@
+{
+  "EnMeralcoPaid": "Electric Bill Paid!",
+  "TgMeralcoPaid": "Bayad Na Meralco Bill",
+
+  "EnWaterPaid": "Water Bill Paid!",
+  "TgWaterPaid": "Bayad Na Tubig!",
+
+  "EnRentPaid": "Rent Paid!!",
+  "TgRentPaid": "Bayad Na Rent Bill",
+
+  "EnTaxPaid": "Taxes Form Paid!",
+  "TgTaxPaid": "Bayad Na Tax Form!",
+
+  "EnMeralcoUnPaid": "Electric Bill Unpaid!",
+  "TgMeralcoUnPaid": "Hindi Na Bayad Si Meralco Bill",
+
+  "EnWaterUnPaid": "Water Bill Unpaid!",
+  "TgWaterUnPaid": "Hindi Bayad Na Tubig!",
+
+  "EnRentUnPaid": "Rent Unpaid!!",
+  "TgRentUnPaid": "Hindi Bayad Na Rent Bill",
+
+  "EnTaxUnPaid": "Taxes Form Unpaid!",
+  "TgTaxUnPaid": "Hindi Bayad Na Tax Form!",
+
+  "EnBuyRequest": "Can I Buy",
+  "EnBuyRequest2": "How Much Is",
+
+  "TgBuyRequest": "Magkano Si",
+  "TgBuyRequest2": "Pa Bili Po",
+
+  "EnThankYou": "Thank You!",
+  "EnThankYou2": "Thank You So Much!",
+
+  "TgThankYou": "Salamat Po",
+  "TgThankYou2": "Maraming Salamat Po!",
+
+  "EnRanOut": "We Have No More! Sorry",
+  "TgRanOut": "Wala Na Po! Sorry!",
+
+  "EnLess": "We Have Less Of That! Sorry",
+  "TgLess": "Kumulang Po.. Sorry Po!",
+
+  "TgYouLost": "Natalo Ka",
+  "EnYouLost": "You Lost!",
+
+  "TgGuessPrice": "Hulaan Price",
+  "EnGuessPrice": "Guess Price",
+
+  "TgTypeLoadToLoad": "Mga load save file, Uri mga Load, K?",
+  "EnTypeLoadToLoad": "To Load, Type Load. K?",
+
+  "EnUndercharge": "Note : You Undercharged!",
+  "TgUndercharge": "Note : Nag-Undercharged!",
+
+  "EnWhatToDo": "What U Wanna Do",
+  "TgWhatToDo": "Anong Gusto Mong Gawin?",
+
+  "EnMoney": "Balance",
+  "TgMoney": "Pera",
+
+  "EnRefill": "You Ran Out! Type Y To Refill",
+  "TgRefill": "Wala na Supplies! I-Type Y Upang Refill ",
+
+  "EnFailRefill": "Cannot Refill Because You Lack Proper Indigerents",
+  "TgFailRefill": "Hindi Magagawa Refill Ito Dahil Utang Indigerents",
+
+  "EnFailLoadFile": "Failed To Load A Save Slot",
+  "TgFailLoadFile": "Hindi Na Load Save Slot",
+
+  "EnNameSave": "Name Save File",
+  "TgNameSave": "Ano Pangalan Si Save File?",
+
+  "EnCantSave": "Cannot Save Progress, try again",
+  "TgCantSave": "Hindi Na Save Progress, Try again",
+
+  "EnTomatoName": "Tomato",
+  "TgTomatoName": "Kamatis",
+
+  "EnOnionName": "Onion",
+  "TgOnionName": "Sibuyas",
+
+  "EnPotatoName": "Potato",
+  "TgPotatoName": "Patatas",
+
+  "EnGarlicName": "Garlic",
+  "TgGarlicName": "Bawang",
+
+  "EnRiceName": "Rice",
+  "TgRiceName": "Bigas",
+
+  "EnEggName": "Egg",
+  "TgEggName": "Itlog",
+
+  "EnBought": "You Bought",
+  "TgBought": "Bumili!",
+
+  "EnCannotBuy": "You Cannot Buy. You Owe Or Item Does Not Exist",
+  "TgCannotBuy": "Hindi Bili. Utang Mo Or Hindi Na Exist Sa Item",
+
+  "EnWashDish": "Wash The Dish To Get More Plates",
+  "TgWashDish": "Wash Ng Dishes To Serve Sa Customers",
+
+  "EnHowMuch": "How Much?",
+  "TgHowMuch": "Ilan Ang Bumili?",
+
+  "EnWhatFile": "What File To Load",
+  "TgWhatFile": "Anong File Pa Load?",
+
+  "EnNoSeat": "Sorry! No Seat Available",
+  "TgNoSeat": "Sorry Po Kuya/Atee. Zero Seats Available",
+
+  "EnWhatRecipe": "What recipe?",
+  "TgWhatRecipe": "Anong Recipe?",
+
+  "EnRecipeFail": "Recipe Fail",
+  "TgRecipeFail": "Hindi magtagumpay Sa Recipe!",
+
+  "EnPlay": "Play",
+  "TgPlay": "Maglaro",
+
+  "EnNewValue": "Type A New Value",
+  "TgNewValue": "Sumalat Ng New Value",
+
+  "EnCannotSet": "U Cannot Adjust Setting Value",
+  "TgCannotSet": "Hindi Pa Setting",
+
+  "EnWhatColor": "What Color?",
+  "TgWhatColor": "Anong Color?",
+
+  "EnQuit": "Thanks For Playing!",
+  "TgQuit": "Maraming Salamat Ng Maglaro!"
+
+}

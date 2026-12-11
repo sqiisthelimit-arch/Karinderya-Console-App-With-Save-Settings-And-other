@@ -1,0 +1,95 @@
+Starting Carinderia Sim
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+Checking If User Selected Tagalog Or English? False
+User input and other factors processed
+User at Menu MainLoading Save File KarinderyaManager.Json.Json
+New Customer
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Method Seaty() Is InvokedNew Customer
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Method Seaty() Is InvokedNew Customer
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Method Seaty() Is InvokedNew Customer
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Method Seaty() Is InvokedNew Customer
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Method Seaty() Is InvokedNew Customer
+Printbeep() Method Invoked With System.String Parameter
+User RefillNew Customer
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
+Printbeep() Method Invoked With System.String Parameter
